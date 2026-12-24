@@ -1,0 +1,23 @@
+# Lines printed by src/colab/seeds_and_specs.py, copied from the executed Colab notebook.
+# The summary.json files of these runs were lost when the Colab VM was recycled.
+# Runs marked (re-run) were killed by the runtime in the first loop and repeated one by one;
+# the printed tail of a re-run holds only the QAT line.
+
+MOBILENET_MULTI_AVG_I384 seed=0
+FLOAT AP=0.9030
+QAT AP=0.0021  retention=0.0023
+
+MOBILENET_MULTI_AVG_I384 seed=1
+FLOAT AP=0.9223
+QAT AP=0.0006  retention=0.0007
+
+MOBILENET_MULTI_AVG_I384 seed=2
+FLOAT AP=0.9158
+MOBILENET_MULTI_AVG_I384 seed=2 (re-run)
+QAT AP=0.0014  retention=0.0016
+
+MOBILENET_V2 seed=0 (re-run)
+QAT AP=0.0536  retention=0.0632
+
+MOBILENET_V2_I320 seed=0 (re-run)
+QAT AP=0.1653  retention=0.1854

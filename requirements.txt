@@ -1,0 +1,8 @@
+# Local evaluation, tests and plots. Training needs the Colab environment in the notebook.
+matplotlib
+numpy
+pycocotools
+pytest
+
+# only for running the exported .tflite models (not needed with --rescore):
+# mediapipe

@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+ImportError: cannot import name 'runtime_version' from 'google.protobuf' (/content/py311/lib/python3.11/site-packages/google/protobuf/__init__.py)
+Total params: 4021567 (15.34 MB)
+Trainable params: 3973503 (15.16 MB)
+FLOAT AP=0.6636
+=== QAT lr=0.3 ===
+Total params: 4021567 (15.34 MB)
+Trainable params: 3973503 (15.16 MB)
+lr=0.3  AP=0.0016  retention=0.0025
+=== QAT lr=0.03 ===
+Total params: 4021567 (15.34 MB)
+Trainable params: 3973503 (15.16 MB)
+lr=0.03  AP=0.0000  retention=0.0000
+=== QAT lr=0.003 ===
+Total params: 4021567 (15.34 MB)
+Trainable params: 3973503 (15.16 MB)
+lr=0.003  AP=0.0000  retention=0.0000
+Total params: 4021567 (15.34 MB)
+Trainable params: 3973503 (15.16 MB)
+        lr        AP   retention
+     float    0.6636      1.0000
+       0.3    0.0016      0.0025
+      0.03    0.0000      0.0000
+     0.003    0.0000      0.0000

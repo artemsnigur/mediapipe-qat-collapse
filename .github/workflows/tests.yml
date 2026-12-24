@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+      - name: Recompute the saved metrics
+        run: |
+          curl -sSfLo figurines.zip https://storage.googleapis.com/mediapipe-tasks/object_detector/android_figurine.zip
+          mkdir -p data && unzip -q figurines.zip -d data
+          for spec in MOBILENET_MULTI_AVG MOBILENET_MULTI_AVG_I384; do
+            python src/eval_tflite.py --rescore --run-dir results/colab/$spec --val-dir data/android_figurine/validation
+          done

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# downloaded dataset and exported models
+data/
+*.tflite
+*.zip
+float_ckpt.*

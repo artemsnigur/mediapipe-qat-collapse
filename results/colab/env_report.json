@@ -1,0 +1,32 @@
+{
+  "python": "3.11.16",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "imports": {
+    "numpy": "1.26.4",
+    "tensorflow": "2.15.1",
+    "mediapipe": "0.10.14",
+    "mediapipe_model_maker": "?"
+  },
+  "api": {
+    "from_coco_folder": "(data_dir: str, max_num_images: Optional[int] = None, cache_dir: Optional[str] = None) -> 'Dataset'",
+    "HParams": "(learning_rate: float = 0.3, batch_size: int = 8, epochs: int = 30, steps_per_epoch: Optional[int] = None, class_weights: Optional[Mapping[int, float]] = None, shuffle: bool = False, repeat: bool = False, export_dir: str = '/tmp/tmphp2rioj9', distribution_strategy: str = 'off', num_gpus: int = 0, tpu: str = '', cosine_decay_epochs: Optional[int] = None, cosine_decay_alpha: float = 1.0) -> None",
+    "QATHParams": "(learning_rate: float = 0.3, batch_size: int = 8, epochs: int = 15, decay_steps: int = 8, decay_rate: float = 0.96) -> None",
+    "create": "(train_data: mediapipe_model_maker.python.vision.object_detector.dataset.Dataset, validation_data: mediapipe_model_maker.python.vision.object_detector.dataset.Dataset, options: mediapipe_model_maker.python.vision.object_detector.object_detector_options.ObjectDetectorOptions) -> 'ObjectDetector'",
+    "evaluate": "(self, dataset: mediapipe_model_maker.python.vision.object_detector.dataset.Dataset, batch_size: int = 1) -> Tuple[List[float], Dict[str, float]]",
+    "quantization_aware_training": "(self, train_data: mediapipe_model_maker.python.vision.object_detector.dataset.Dataset, validation_data: mediapipe_model_maker.python.vision.object_detector.dataset.Dataset, qat_hparams: mediapipe_model_maker.python.vision.object_detector.hyperparameters.QATHParams) -> None",
+    "restore_float_ckpt": "(self) -> None",
+    "export_model": "(self, model_name: str = 'model.tflite', quantization_config: Optional[mediapipe_model_maker.python.core.utils.quantization.QuantizationConfig] = None)",
+    "for_float16": "() -> 'QuantizationConfig'",
+    "for_int8": "(representative_data: mediapipe_model_maker.python.core.data.dataset.Dataset, quantization_steps: int = 500, inference_input_type: tensorflow.python.framework.dtypes.DType = tf.uint8, inference_output_type: tensorflow.python.framework.dtypes.DType = tf.uint8, supported_ops: tensorflow.lite.python.convert.OpsSet = <OpsSet.TFLITE_BUILTINS_INT8: 'TFLITE_BUILTINS_INT8'>) -> 'QuantizationConfig'"
+  },
+  "problems": [],
+  "gpu": [
+    "/physical_device:GPU:0"
+  ],
+  "supported_models": [
+    "MOBILENET_MULTI_AVG",
+    "MOBILENET_MULTI_AVG_I384",
+    "MOBILENET_V2",
+    "MOBILENET_V2_I320"
+  ]
+}
