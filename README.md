@@ -5,6 +5,8 @@ object detector from an AP of about 0.9 to about 0.002. This repository shows th
 collapse does not need a difficult dataset, finds where in the pipeline it appears, and
 checks a quantization path that works.
 
+This work is part of my research at [RCM2+](https://rcm2pt.org), a research centre in Coimbra, Portugal.
+
 ![AP before and after QAT for four detectors, and AP of the exported files](docs/figures/overview.png)
 
 Full write-up: [docs/write-up.md](docs/write-up.md)
